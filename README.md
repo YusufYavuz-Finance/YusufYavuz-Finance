@@ -20,7 +20,7 @@ I bridge traditional financial analysis with AI-leveraged product development—
 ---
 
 #### Connect
-- **Portfolio:** [yusufyavuz.dev](https://yusufyavuz.dev)
+- **Portfolio:** 
 - **LinkedIn:** [linkedin.com/in/yusuf-yavuz-793a132a8](https://www.linkedin.com/in/yusuf-yavuz-793a132a8)
 
 <!--
