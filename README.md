@@ -7,7 +7,7 @@ I bridge traditional financial analysis with AI-leveraged product development—
 ---
 
 #### Featured Projects
-- **[Equo Ecosystem](https://github.com/YusufYavuz-Finance/Equo-web)** — AI-powered financial literacy and digital asset ecosystem combining market tracking (`yeni-borsa`), custody concepts (`new-wallet`), and guided learning.
+- **[Equo Ecosystem](https://github.com/YusufYavuz-Finance/Equo-web)** — AI-powered financial literacy and digital asset ecosystem combining market tracking (`Equo-Borsa`), custody concepts (`Equo-Wallet`), and guided learning.
 - **[Time Capsule](https://github.com/YusufYavuz-Finance/Time-Capsule)** — Interactive MVP modeling time-locked asset governance and smart contract logic.
 - **Market & Strategy Prototypes** — Analytical web tools exploring Dollar Cost Averaging (DCA) strategies, risk-return trade-offs, and retail investor education.
 
