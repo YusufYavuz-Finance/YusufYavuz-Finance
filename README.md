@@ -21,7 +21,7 @@ I bridge traditional financial analysis with AI-leveraged product development—
 
 #### Connect
 - **Portfolio:** 
-- **LinkedIn:** [linkedin.com/in/yusuf-yavuz-793a132a8](https://www.linkedin.com/in/yusuf-yavuz-793a132a8)
+- **LinkedIn:** [linkedin.com/in/yusuf-yavuz](https://linkedin.com/in/yusuf-yavuz)
 
 <!--
 **YusufYavuz-Finance/YusufYavuz-Finance** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
