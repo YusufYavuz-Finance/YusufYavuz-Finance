@@ -15,7 +15,7 @@ I bridge traditional financial analysis with AI-leveraged product development—
 
 #### Core Focus & Toolkit
 - **Finance & Analysis:** Financial Statement Analysis, Capital Markets, Portfolio & Risk Management, Valuation, Microsoft Office (Excel, Word, PowerPoint)
-- **Product & Web:** TypeScript, React / Vite, Supabase, Git & GitHub, AI-Leveraged Product Development
+- **Product & Web:** Supabase, Git & GitHub, AI-Leveraged Product Development
 
 ---
 
